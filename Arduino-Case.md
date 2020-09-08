@@ -11,6 +11,14 @@
  * mælti artuino tækið til að fá nákvæmar mælingar til að nota í tinkercad,
  * Skrifaði niður stærður að öllum pörtum sem þurfti að setja saman til að búa til hulstrið
 
+[Niðurhala hönnunarteikningu](https://github.com/sveinnoli/vesm1_h20/blob/master/verkefni1/Arduino%20Case%20.stl)
+
+[Hönnunar teikning í Tinkercad](https://www.tinkercad.com/things/5c0YHR1vkQJ-arduino-case)
+
+![Hulstrið](https://github.com/sveinnoli/vesm1_h20/blob/master/verkefni1/hulstur.png)
+
+![Lokið](https://github.com/sveinnoli/vesm1_h20/blob/master/verkefni1/lok.png)
+
 
 
 
