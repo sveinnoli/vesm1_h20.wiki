@@ -9,6 +9,8 @@
 
 <b>Verkferil</b>
  * mælti artuino tækið til að fá nákvæmar mælingar til að nota í tinkercad,
+ * Skrifaði niður stærður að öllum pörtum sem þurfti að setja saman til að búa til hulstrið
+
 
 
 
