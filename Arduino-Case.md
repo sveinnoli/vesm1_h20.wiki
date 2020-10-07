@@ -1,6 +1,6 @@
 <b>Tilgángur</b>
 
- * hönnunin var gerð svo það mundi venda arduino frá umhverfinu og geta tengt það meðan það er í hulstrinu
+ * hönnunin var gerð svo það mundi venda arduino frá umhverfinu og auðveldir að taka það á milli staða vegna lóðunum sem eru á því.
 
 <b>Helstu atriði og vandamál</b>
 
