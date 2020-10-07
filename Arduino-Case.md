@@ -19,6 +19,8 @@
 
 ![Lokið](https://github.com/sveinnoli/vesm1_h20/blob/master/verkefni1/lok.png)
 
+### Útkoma hulstrið
+
 ![Mynd af hulstrinu með lokinu á](https://github.com/sveinnoli/vesm1_h20/blob/master/verkefni1/closed_case.jpg)
 
 ![Mynd af hulstrinu án lokinu](https://github.com/sveinnoli/vesm1_h20/blob/master/verkefni1/open_case.jpg)
