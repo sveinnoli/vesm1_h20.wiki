@@ -1,6 +1,6 @@
 Hönnunarteikning(Verið að búa til boxið)
 
-Samsetning
+mynd af Samsetningu
 
 Myndband af virkni
 
