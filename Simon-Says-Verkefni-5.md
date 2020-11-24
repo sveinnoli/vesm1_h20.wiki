@@ -1,9 +1,14 @@
-Hönnunarteikning(Verið að búa til boxið)
+### Hönnunarteikning(Verið að búa til boxið)
 
-mynd af Samsetningu
+### mynd af Samsetningu
+![Samsetning](https://github.com/sveinnoli/vesm1_h20/blob/master/Verkefni5/samsetning.PNG)
 
-Myndband af virkni
+### Myndband af virkni
+[Hlaða niður myndband af virkni](https://github.com/sveinnoli/vesm1_h20/blob/master/Verkefni5/simonsaysvirkni.mp4)
 
-Ljósmynd af lóðun
+### Ljósmynd af lóðun
+![Mynd af lóðun](https://github.com/sveinnoli/vesm1_h20/blob/master/Verkefni5/20201123_205321.jpg)
+![Mynd af lóðun](https://github.com/sveinnoli/vesm1_h20/blob/master/Verkefni5/20201123_205453.jpg)
 
-myndband og mynd af útkomu
+### myndband og mynd af útkomu
+Kemur þegar er búinn að fá hulstrið utan um Simon Says.
