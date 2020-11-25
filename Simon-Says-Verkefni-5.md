@@ -1,4 +1,5 @@
-### Hönnunarteikning(Verið að búa til boxið)
+### Hönnunarteikning
+[Hlaða niður Hönnunarteikningu](https://github.com/sveinnoli/vesm1_h20/blob/master/Verkefni5/Simon%20Says.stl)
 
 ### mynd af Samsetningu
 ![Samsetning](https://github.com/sveinnoli/vesm1_h20/blob/master/Verkefni5/samsetning.PNG)
