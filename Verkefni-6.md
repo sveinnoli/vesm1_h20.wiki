@@ -26,4 +26,4 @@ Mynd af tanhjóli og gírum sem eru 1/2 * 1/2 * 1/2 * 1/5 * 1/5 * 1/5 = 1:1000
 [Svg skrá af tanhjólum](https://github.com/sveinnoli/vesm1_h20/blob/master/Verkefni6/gears.svg)
 ## Mynd af talíu sem þið hannið
 > #### Hannið talíu sem nægir sem viðbót við gírana að lyfta 1 kg.
-https://github.com/sveinnoli/vesm1_h20/blob/master/Verkefni6/snatchblocks.PNG
+![Snatch blocks](https://github.com/sveinnoli/vesm1_h20/blob/master/Verkefni6/snatchblocks.PNG)
