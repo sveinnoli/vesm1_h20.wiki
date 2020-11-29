@@ -13,8 +13,8 @@ mótorinn á fullum hraða getur gefið út 2.5kg-m eða (2.5kg-m * 9.80665 N) =
 torq mótors er 2.5kg-cm breytti því yfir í g-cm Þá breytist það í 2500g-cm og svo yfir í 24.5N-cm
 m= F/g eða 24.5N/9.8m/sek^2  = 2.5kg-m breytt í 2500g-m = 250000g-cm.
 
-Til að lyfta 250g finnum við gear ratio, 250g/250000g = 1000
-Gírahlutfall: 1/2 * 1/2 * 1/2 * 1/5 * 1/5 * 1/5 = 1000
+Til að lyfta 250g finnum við gear ratio, 250g/250000g = 1000 
+Gírahlutfall: 1/2 * 1/2 * 1/2 * 1/5 * 1/5 * 1/5 = 1000 eða 1:1000
 
 Það er líklega villa hérna víst að vitið mitt um eðlisfræði er ekki það góð. ég vill reyna að læra meira um þétta þannig ef þú gætir leiðrétt allir villur hjá mer væri ég mjög þákklátur.
 
