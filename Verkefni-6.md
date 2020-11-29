@@ -9,7 +9,7 @@ mótorinn á fullum hraða getur gefið út 2.5kg-m eða (2.5kg-m * 9.80665 N) =
 þannig það er með (24.5/9.8) = 2.5x meiri kraft en þarfnast til að lyfta 1kg.
 
 
-torq mótors er 2.5kg-cm breytti því yfir í g-cm sem þá það í 2500g-cm og svo yfir í 24.5N-cm
+torq mótors er 2.5kg-cm breytti því yfir í g-cm Þá breytist það í 2500g-cm og svo yfir í 24.5N-cm
 m= F/g eða 24.5N/9.8m/sek2  = 2.5kg-m breytt í 2500g-m = 250000g-cm.
 
 Til að lyfta 250g finnum við gear ratio, 250g/250000g = 1000
