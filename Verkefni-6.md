@@ -6,7 +6,7 @@
 við getum notað f (N) = m (kg) x a (m/second²) til að finna út hversu mikil kraft þarf til að lyfta 1kg.
 f(N) = 1kg x (m/second²) = 9.8N-m
 mótorinn á fullum hraða getur gefið út 2.5kg-m eða (2.5kg-m * 9.80665 N) = 24.5N-m
-þannig það er með (24.5/9.8) = 2.5x meiri kraft en þarfnast til að lyfta 1kg.
+þannig það er með (24.5/9.8) = 2.5 sinum meiri kraft en þarfnast til að lyfta 1kg.
 
 
 torq mótors er 2.5kg-cm breytti því yfir í g-cm Þá breytist það í 2500g-cm og svo yfir í 24.5N-cm
