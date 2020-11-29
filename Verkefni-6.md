@@ -26,4 +26,9 @@ Mynd af tanhjóli og gírum sem eru 1/2 * 1/2 * 1/2 * 1/5 * 1/5 * 1/5 = 1:1000
 [Svg skrá af tanhjólum](https://github.com/sveinnoli/vesm1_h20/blob/master/Verkefni6/gears.svg)
 ## Mynd af talíu sem þið hannið
 > #### Hannið talíu sem nægir sem viðbót við gírana að lyfta 1 kg.
+Mótorin gefur frá ser 2.5kg af kraft, þannig með sjö talíur getur það lyft 17.5kg.
+Til að lyfta aðeins 1kg með mótorinum þurfti mótorin að gefa út 1kg/7 = 0.143kg af afli.
+
+Efri talían er nóg til að lyfta 1kg sem er beðið um en það er bara útaf því að mótorin sem ég nota getur gefið út 2.5kg af krafti, ef mótor gæti t.d aðeins gefið 0.5kg af krafti þurfti 2 talíur 0.5kg+0.5kg = 1kg. 
+
 ![Snatch blocks](https://github.com/sveinnoli/vesm1_h20/blob/master/Verkefni6/snatchblocks.PNG)
