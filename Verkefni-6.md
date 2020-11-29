@@ -4,7 +4,7 @@
 [Arduino mótor](https://components101.com/servo-motor-basics-pinout-datasheet)
 
 við getum notað f (N) = m (kg) x a (m/second^2) til að finna út hversu mikil kraft þarf til að lyfta 1kg.
-f(N) = 1kg x (m/second^2) = 9.8N-m núna vitum við að það þarf 9.8N-m til að geta byrjað lyfta 1kg.
+f(N) = 1kg x (9.8m/second^2) = 9.8N-m núna vitum við að það þarf 9.8N-m til að geta byrjað lyfta 1kg.
 mótorinn á fullum hraða getur gefið út 2.5kg-m eða (2.5kg-m * 9.80665 N) = 24.5N-m
 þannig það er með (24.5/9.8) = 2.5 sinum meiri kraft en þarfnast til að lyfta 1kg.
 
