@@ -21,6 +21,8 @@ Gírahlutfall: 1/2 * 1/2 * 1/2 * 1/5 * 1/5 * 1/5 = 1000 eða 1:1000
 
 ## Mynd af tannhjólum sem þið gerið Inkscape
 > #### Hannið tannhjól og gíra í Inkscape.
-
+Mynd af tanhjóli og gírum sem eru 1/2 * 1/2 * 1/2 * 1/5 * 1/5 * 1/5 = 1:1000
+![Mynd](https://github.com/sveinnoli/vesm1_h20/blob/master/Verkefni6/gears.png)
+[Svg skrá af tanhjólum](https://github.com/sveinnoli/vesm1_h20/blob/master/Verkefni6/gears.svg)
 ## Mynd af talíu sem þið hannið
 > #### Hannið talíu sem nægir sem viðbót við gírana að lyfta 1 kg.
