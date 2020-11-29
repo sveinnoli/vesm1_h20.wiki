@@ -1,6 +1,6 @@
 ## Lýsing á verkefni þar sem þið lýsið því sem þið gerðuð
-> ### Sýnið útreikninga á gírhlutföllum
-> ### Þarf að lyfta 1kg með mótor, hæð skiptir ekki máli. Þyngdarhröðun jarðar er (9.8m/sek2 ) 
+> #### Sýnið útreikninga á gírhlutföllum
+> #### Þarf að lyfta 1kg með mótor, hæð skiptir ekki máli. Þyngdarhröðun jarðar er (9.8m/sek2 ) 
 [Arduino mótor](https://components101.com/servo-motor-basics-pinout-datasheet)
 
 við getum notað f (N) = m (kg) x a (m/second²) til að finna út hversu mikil kraft þarf til að lyfta 1kg.
