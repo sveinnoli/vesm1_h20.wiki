@@ -19,6 +19,7 @@ Gírahlutfall: 1/2 * 1/2 * 1/2 * 1/5 * 1/5 * 1/5 = 1000
 
 
 ## Mynd af tannhjólum sem þið gerið Inkscape
+> #### Hannið tannhjól og gíra í Inkscape.
 
 ## Mynd af talíu sem þið hannið
 > #### Hannið talíu sem nægir sem viðbót við gírana að lyfta 1 kg.
