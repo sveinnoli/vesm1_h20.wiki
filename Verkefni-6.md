@@ -2,21 +2,19 @@
 > #### Sýnið útreikninga á gírhlutföllum
 > #### Þarf að lyfta 1kg með mótor, hæð skiptir ekki máli. Þyngdarhröðun jarðar er (9.8m/sek^2 ) 
 [Arduino mótor](https://components101.com/servo-motor-basics-pinout-datasheet)
-##### Torq: 2.5kg-m
+##### Torq: 2.5kg-cm
 
+#### Reikna hversu mikið afl þarf til að lyfta 1kg.
 við getum notað f (N) = m (kg) x a (m/second^2) til að finna út hversu mikil kraft þarf til að lyfta 1kg.
-f(N) = 1kg x (9.8m/second^2) = 9.8N-m núna vitum við að það þarf 9.8N-m til að geta byrjað lyfta 1kg.
-mótorinn á fullum hraða getur gefið út 2.5kg-m eða (2.5kg-m * 9.80665 N) = 24.5N-m
-þannig það er með (24.5/9.8) = 2.5 sinum meiri kraft en þarfnast til að lyfta 1kg.
+f(N) = 1kg x (9.8m/second^2) = 9.8N núna vitum við að það þarf 9.8N til að geta lyft 1kg.
 
 
-torq mótors er 2.5kg-cm breytti því yfir í g-cm Þá breytist það í 2500g-cm og svo yfir í 24.5N-cm
-m= F/g eða 24.5N/9.8m/sek^2  = 2.5kg-m breytt í 2500g-m = 250000g-cm.
+#### Reikna snúningsvægi mótor og gírhlutfall.
+breyti 2.5kg-cm í Newton Meter sem er = 0.24516625N
+Reiknaður massi m= F/g eða 0.24516625N/9.8m/second^2 = 0.0250169642857143kgm breytt í 25.016964g*m = 0.25017g-cm*m = 25.017gcm þá væri snúningsvægur mótors 25.017gcm eða námunda að heiltölu svo 25gcm 
+þannig gírhlutfall til að lyfta 300g væri: 300/25 = 12 og lausn við því á gírum væri 1/2 * 1/2 * 1/3 = 12 eða 2*2*3 = 12.
 
-Til að lyfta 250g finnum við gear ratio, 250g/250000g = 1000 
-Gírahlutfall: 1/2 * 1/2 * 1/2 * 1/5 * 1/5 * 1/5 = 1000 eða 1:1000
 
-Það er líklega villa hérna víst að vitið mitt um eðlisfræði er ekki það góð. ég vill reyna að læra meira um þétta þannig ef þú gætir leiðrétt allir villur hjá mer væri ég mjög þákklátur.
 
 
 ## Mynd af tannhjólum sem þið gerið Inkscape
