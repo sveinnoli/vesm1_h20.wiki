@@ -23,7 +23,7 @@ Mynd af tanhjóli og gírum sem eru 1/2 * 1/2 * 1/3 * 1/5 = 60.
 ## Mynd og útreikningur af talíu sem nægir sem viðbót að lyfta 1kg.
 Mótorinn getur lyft 5gcm, með gíronum getur hann lyft 60x 5g = 300g til að geta lyft 1kg þarf talían að bæta við að minsta kosti 1000g/300g = 3.33x kraft
 þannig við búum til talíu sem gefur frá ser 4x meiri kraft sem leyfir mótorinum og gíronum með talíuni að lyfta 1200g.
-![Talia](https://github.com/sveinnoli/vesm1_h20/blob/master/Verkefni6/talia.png)
+![Talia](https://github.com/sveinnoli/vesm1_h20/blob/master/Verkefni6/talia.PNG)
 
 
 ## Mynd af talíu sem þið hannið
