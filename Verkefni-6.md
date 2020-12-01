@@ -1,6 +1,14 @@
 ## Lýsing á verkefni þar sem þið lýsið því sem þið gerðuð
 > #### Sýnið útreikninga á gírhlutföllum
-> #### Þarf að lyfta 1kg með mótor, hæð skiptir ekki máli. Þyngdarhröðun jarðar er (9.8m/sek^2 ) 
+> #### Þarf að lyfta 1kg með mótor og tannhjóli, hæð skiptir ekki máli. Þyngdarhröðun jarðar er (9.8m/sek^2 ) 
+
+### Hvað ég gerði.
+Ég byrjaði að reikna út hvað þurfti mikið afl **F(N)** til að lyfta **1kg** með því að nota **f (N) = m (kg) x g (9.8m/second^2)**.
+
+Svo reiknaði ég gírhlutfall út frá torq hja DC mótorinum sem var með **5gcm** með því að nota **m = F/g** og svo breyta svarinu sem er í **kgm** yfir í **gcm**. og svo fann ég ratio milli þyngd og torq til að geta fundið út gírshlutfall þá nota ég **kg/gcm = 60** og svo notaði ég einfaldan hugareikning til að loksins finna gírshlutfall **1/2 * 1/2 * 1/3 * 1/5 = 60** 
+
+Og til loks reiknaði ég hvað þurfti mikið auka afl til að lyfta 1kg og hannaði og bæti við talíu til að geta lyft **1kg**: **5g * 60 = 300g 1000/300g = 3.33** þá þarf ég **3.33x** meiri afl til að geta lyft 1kg, ef ég bæti við fjórum reipum með talíu fæ ég fjörfald sinum aflið **4 * 300 = 1200g** og það mundi næga til að lyfta **1kg**.
+
 
 
 #### Reikna hversu mikið afl þarf til að lyfta 1kg.
