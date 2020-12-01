@@ -10,7 +10,7 @@ f(N) = 1kg x (9.8m/second^2) = 9.8N núna vitum við að það þarf 9.8N til a�
 
 Motor: Enginn tæknilýsing fannst. en við vitum að torqið er: **5gcm** Eða **0.00049N**.
 #### Reikna snúningsvægi mótor og gírhlutfall.
-við vitum að torq er 5gcm eða 0.00049N. Reiknaður massi m = F/g eða  0.00049N/9.8m/second^2 = 0,00005kgm breytt í 0.05g*m = 0.05 * 100 = 5gcm þá vituð við að snúníngsvægi mótors er: 5gcm.
+við vitum að torq er 5gcm eða 0.00049N og getum reiknað torq mótors með f(N) = m(kg) x a(m/second^2). Reiknaður massi m = F/g eða  0.00049N/9.8m/second^2 = 0,00005kgm breytt í 0.05g*m = 0.05 * 100 = 5gcm þá vituð við að snúníngsvægi mótors er: 5gcm.
 og svo gírhlutfall við þennan mótor og 300g er: 300g/5g = 60 eða 1:60 og hægt að útfæra þetta sem: 1/2 * 1/2 * 1/3 * 1/5.
 
 
