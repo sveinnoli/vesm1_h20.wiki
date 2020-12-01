@@ -17,8 +17,8 @@ og svo reiknum við gírhlutfall við þennan mótor með því að lyfta 300g. 
 ## Mynd af tannhjólum sem þið gerið Inkscape
 > #### Hannið tannhjól og gíra í Inkscape.
 Mynd af tanhjóli og gírum sem eru 1/2 * 1/2 * 1/2 * 1/5 * 1/5 * 1/5 = 1:1000
-![Mynd](https://github.com/sveinnoli/vesm1_h20/blob/master/Verkefni6/gears.png)
-[Svg skrá af tanhjólum](https://github.com/sveinnoli/vesm1_h20/blob/master/Verkefni6/gears.svg)
+![Mynd](https://github.com/sveinnoli/vesm1_h20/blob/master/Verkefni6/gearsverkefni6.PNG)
+[Svg skrá af tanhjólum](https://github.com/sveinnoli/vesm1_h20/blob/master/Verkefni6/gearsverkefni6.svg)
 ## Mynd af talíu sem þið hannið
 > #### Hannið talíu sem nægir sem viðbót við gírana að lyfta 1 kg.
 Mótorin gefur frá ser 2.5kg af kraft, þannig með sjö talíur getur það lyft 17.5kg.
