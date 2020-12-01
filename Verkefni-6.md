@@ -3,7 +3,6 @@
 > #### Þarf að lyfta 1kg með mótor, hæð skiptir ekki máli. Þyngdarhröðun jarðar er (9.8m/sek^2 ) 
 
 
-
 #### Reikna hversu mikið afl þarf til að lyfta 1kg.
 við getum notað f (N) = m (kg) x a (m/second^2) til að finna út hversu mikil kraft þarf til að lyfta 1kg.
 f(N) = 1kg x (9.8m/second^2) = 9.8N núna vitum við að það þarf 9.8N til að geta lyft 1kg.
@@ -19,6 +18,7 @@ og svo reiknum við gírhlutfall við þennan mótor með því að lyfta 300g. 
 Mynd af tanhjóli og gírum sem eru 1/2 * 1/2 * 1/3 * 1/5 = 60.
 ![Mynd](https://github.com/sveinnoli/vesm1_h20/blob/master/Verkefni6/gearsverkefni6.PNG)
 [Svg skrá af tanhjólum](https://github.com/sveinnoli/vesm1_h20/blob/master/Verkefni6/gearsverkefni6.svg)
+
 
 ## Mynd af talíu sem þið hannið
 > #### Hannið talíu sem nægir sem viðbót við gírana að lyfta 1 kg.
