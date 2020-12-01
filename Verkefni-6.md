@@ -2,18 +2,16 @@
 > #### Sýnið útreikninga á gírhlutföllum
 > #### Þarf að lyfta 1kg með mótor, hæð skiptir ekki máli. Þyngdarhröðun jarðar er (9.8m/sek^2 ) 
 
+
+
 #### Reikna hversu mikið afl þarf til að lyfta 1kg.
 við getum notað f (N) = m (kg) x a (m/second^2) til að finna út hversu mikil kraft þarf til að lyfta 1kg.
 f(N) = 1kg x (9.8m/second^2) = 9.8N núna vitum við að það þarf 9.8N til að geta lyft 1kg.
 
-
-
+Motor: Enginn tæknilýsing fannst. en við vitum að torqið er: **5gcm** Eða **0.00049N**.
 #### Reikna snúningsvægi mótor og gírhlutfall.
-breyti 2.5kg-cm í Newton Meter sem er = 0.24516625N
-Reiknaður massi m= F/g eða 0.24516625N/9.8m/second^2 = 0.0250169642857143kgm breytt í 25.016964g*m = 0.25017g-cm*m = 25.017gcm þá væri snúningsvægur mótors 25.017gcm eða námunda að heiltölu svo 25gcm 
-þannig gírhlutfall til að lyfta 300g væri: 300/25 = 12 og lausn við því á gírum væri 1/2 * 1/2 * 1/3 = 12 eða 2*2*3 = 12.
-
-
+við vitum að torq er 5gcm eða 0.00049N. Reiknaður massi m = F/g eða  0.00049N/9.8m/second^2 = 0,00005kgm breytt í 0.05g*m = 0.05 * 100 = 5gcm þá vituð við að snúníngsvægi mótors er: 5gcm.
+og svo gírhlutfall við þennan mótor og 300g er: 300g/5g = 60 eða 1:60 og hægt að útfæra þetta sem: 1/2 * 1/2 * 1/3 * 1/5.
 
 
 ## Mynd af tannhjólum sem þið gerið Inkscape
