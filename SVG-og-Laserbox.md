@@ -15,4 +15,7 @@
 
 
 ## Ljósmynd af kassa í notkun
-* Kemur þegar er tilbúið.
+
+![Kassi](https://github.com/sveinnoli/vesm1_h20/blob/master/Verkefni4/20201204_092350.jpg)
+
+![kassi2](https://github.com/sveinnoli/vesm1_h20/blob/master/Verkefni4/20201204_092343.jpg)
