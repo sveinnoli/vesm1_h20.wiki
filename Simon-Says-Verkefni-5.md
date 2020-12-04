@@ -13,3 +13,5 @@
 
 ### myndband og mynd af útkomu
 ![Utkoma](https://github.com/sveinnoli/vesm1_h20/blob/master/Verkefni5/20201204_123117.jpg)
+
+[Myndband af virkni](https://www.youtube.com/watch?v=yc2z-AjYlNg&feature=youtu.be&ab_channel=Icgxstriker)
