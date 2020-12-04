@@ -12,4 +12,4 @@
 ![Mynd af lóðun](https://github.com/sveinnoli/vesm1_h20/blob/master/Verkefni5/20201123_205453.jpg)
 
 ### myndband og mynd af útkomu
-Kemur þegar er búinn að fá hulstrið utan um Simon Says.
+![Utkoma](https://github.com/sveinnoli/vesm1_h20/blob/master/Verkefni5/20201204_123117.jpg)
