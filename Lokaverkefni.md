@@ -7,6 +7,10 @@ Notaði engin online hjalpargögn þar sem þetta var allt eitthvað sem hefur v
 
 ### Ljósmynd sem sýnir lóðunina.
 
+![Lóðun án tré](https://github.com/sveinnoli/vesm1_h20/blob/master/Lokaverkefni/20201205_031058.jpg)
+
+![Lóðun án tré](https://github.com/sveinnoli/vesm1_h20/blob/master/Lokaverkefni/20201205_031114.jpg)
+
 #### sas
 
 ### Myndband sem sýnir virkni verkefnisins.
