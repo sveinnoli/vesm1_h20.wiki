@@ -7,10 +7,11 @@ Notaði engin online hjalpargögn þar sem þetta var allt eitthvað sem hefur v
 
 ### Ljósmynd sem sýnir lóðunina.
 
+#### Mynd af lóðun á veroboard
 ![Lóðun án tré](https://github.com/sveinnoli/vesm1_h20/blob/master/Lokaverkefni/20201205_031058.jpg)
 
+#### Mynd af veroboard með lóðuðum hlutum
 ![Lóðun án tré](https://github.com/sveinnoli/vesm1_h20/blob/master/Lokaverkefni/20201205_031114.jpg)
 
-#### sas
-
 ### Myndband sem sýnir virkni verkefnisins.
+Kemur þegar er tilbúið
