@@ -14,4 +14,4 @@ Notaði engin online hjalpargögn þar sem þetta var allt eitthvað sem hefur v
 ![Lóðun án tré](https://github.com/sveinnoli/vesm1_h20/blob/master/Lokaverkefni/20201205_031114.jpg)
 
 ### Myndband sem sýnir virkni verkefnisins.
-Kemur þegar er tilbúið
+[Myndband af virkni](https://youtu.be/JyH32w9dWT8)
